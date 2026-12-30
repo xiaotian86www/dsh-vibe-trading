@@ -1,3 +1,4 @@
 .tmp/
+.pack/
 node_modules/
 *.tgz

@@ -3,6 +3,10 @@
   "version": "1.6.0",
   "description": "DeepSeek Harness bundle that adds the Vibe Trading preset and a Settings page for its MCP market-data sources, credentials and runs directory.",
   "type": "module",
+  "scripts": {
+    "check": "node --check index.js && node --check client.js",
+    "deploy:web": "node scripts/deploy.mjs web"
+  },
   "main": "index.js",
   "exports": {
     ".": "./index.js",
