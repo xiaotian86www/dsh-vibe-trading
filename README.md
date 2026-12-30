@@ -6,7 +6,7 @@
 
 要求 DSH `^0.4.0-rc.1`，并确保 `uvx` 在 DSH 进程的 `PATH` 中（[安装 uv](https://docs.astral.sh/uv/getting-started/installation/)）。
 
-在 DSH Web 的 **插件 → 添加插件** 中安装打包好的 `dsh-vibe-trading-*.tgz`，或直接填写本目录的绝对路径。启用后**新建会话**，在预设中选择 **Vibe Trading**。如仍装有旧的 `dsh-vibe-backtest-preset`，请先停用或移除。
+在 DSH Web 的 **插件 → 添加插件** 中安装 `dsh-vibe-trading` 分发包。启用后**新建会话**，在预设中选择 **Vibe Trading**。如仍装有旧的 `dsh-vibe-backtest-preset`，请先停用或移除。
 
 ## 配置
 
@@ -14,7 +14,7 @@
 
 ### 行情源顺序
 
-点击市场右侧按钮打开排序弹窗，拖拽调整优先级（越靠前越优先），点击 **完成** 后再 **保存**。只支持对默认源重新排序，不能增删或禁用；各市场默认顺序见 `index.js` 的 `MARKET_SOURCES`。
+点击市场右侧按钮打开排序弹窗，拖拽调整优先级（越靠前越优先），点击 **完成** 后再 **保存**。只支持对默认源重新排序，不能增删或禁用。
 
 ### API 凭据
 
@@ -35,16 +35,6 @@
 默认是 `~/.vibe-trading/runs`。可填写以 `runs` 结尾的绝对路径，例如 `D:/vibe-trading-data/runs`；其上级目录会作为 `VIBE_TRADING_HOME`，`sessions`、`uploads` 等数据也位于该目录下。不接受相对路径、UNC 路径、含 `..` 的写法或直接放在磁盘根目录下的 `runs`。
 
 **恢复默认** 会重置以上全部配置并清除已保存的凭据。
-
-## 打包
-
-无需构建，也没有 npm 运行时依赖。在仓库目录执行：
-
-```bash
-npm pack
-```
-
-生成的 `dsh-vibe-trading-<version>.tgz` 可通过 **添加插件** 安装，包内包含 Host 入口、Web 设置页、预设补丁、语言文件、图标和本说明。
 
 ## 说明
 
