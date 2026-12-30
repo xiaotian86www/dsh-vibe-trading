@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Vibe Trading",
+    "description": "Adds the Vibe Trading preset for quantitative research and backtesting with the vibe-trading MCP server, plus Settings for market-data sources, credentials and the runs directory."
+  }
+}

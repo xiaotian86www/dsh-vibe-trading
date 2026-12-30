@@ -1,0 +1,5 @@
+# Vibe Trading preset and its Web settings page are provided by the Host bundle.
+- insert:
+    - id: vibe-trading
+      name: dsh-vibe-trading
+      config: {}

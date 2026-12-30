@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Vibe Trading",
+    "description": "新增 Vibe Trading 预设，通过 vibe-trading MCP 服务进行量化研究、回测与策略验证，并在设置页配置行情源、数据源凭据和 runs 目录。"
+  }
+}
